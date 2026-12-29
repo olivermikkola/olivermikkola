@@ -1,28 +1,22 @@
 # Oliver Mikkola
 
-I build local-first AI tools for everyday hardware at [MoE Systems](https://moesystems.com/) in Turku, Finland.
+I build AI that runs on your own devices, at [MoE Systems](https://moesystems.com/) in Turku, Finland.
 
-### Ready to try
+## Keel: private AI without an account
 
-| Project | Where to start |
+Keel runs open AI models on your own phone or computer and gives them real tools: reading files, making documents and spreadsheets, writing code. You see each change before it is saved.
+
+| | |
 | --- | --- |
-| **Keel Web** | [Launch in your browser](https://moesystems.com/keel/web/) for free, private local AI via WebGPU — no download or login required. |
-| **Keel Desktop** | [Download v0.8.0](https://moesystems.com/keel/desktop/) for macOS, Windows, or Linux — local chat, documents, code, and offline voice via llama.cpp. |
-| **Keel Mobile (iOS)** | Join the [TestFlight beta](https://moesystems.com/keel/mobile/) for an on-device iPhone & iPad agent on Apple Metal. |
-| **MoE Deck** | [Try the alpha](https://moesystems.com/agent-management/) ([source](https://github.com/olivermikkola/moedeck-community)) to steer Claude Code, Codex, Antigravity, OpenCode, and Keel from phone, browser, or terminal. |
+| **On your computer** | [Keel Desktop](https://moesystems.com/keel/desktop/) for Mac, Windows and Linux ([source](https://github.com/olivermikkola/keel-desktop)) |
+| **On iPhone and iPad** | [Keel - Local AI](https://apps.apple.com/app/keel-local-ai/id6833182988) on the App Store |
+| **In your browser** | [Keel Web](https://moesystems.com/keel/web/), nothing to install |
+| **In the terminal** | [Keel Code](https://github.com/olivermikkola/keel-code), a coding agent for small local models |
+| **On Android** | [Pre-alpha](https://github.com/olivermikkola/keel-mobile-android), build it from source |
 
-### Developer & engine tools
+[Keel Arena](https://github.com/olivermikkola/keel-arena) is how I test whether a local model is any good.
 
-| Project | Where to start |
-| --- | --- |
-| **Keel Code** | [Rust terminal coding agent](https://github.com/olivermikkola/keel-code) with CLI, TUI, and approval-based tools for small local models. |
-| **Keel Arena** | [Benchmarking suite](https://github.com/olivermikkola/keel-arena) for edge AI and local coding-agent evaluation. |
-| **3D-auto & GTÅ** | [Explore the Rust + Lua 3D engine](https://github.com/olivermikkola/3D-auto) or [drive around Turku](https://moesystems.com/labs/gta/) in your browser. |
+## Also
 
-### Early prototypes & demos
-
-| Project | Where to start |
-| --- | --- |
-| **Keel Console** | [Living-room local AI prototype](https://github.com/olivermikkola/keel-xbox) for Xbox Series S\|X and TV. |
-| **Keel Mobile for Android** | [Pre-alpha Android-native agent](https://github.com/olivermikkola/keel-mobile-android) built from source via llama.cpp JNI. |
-| **Customer Value Review** | [Interactive hackathon demo](https://moesystems.com/demos/lindstrom/) ([source](https://github.com/olivermikkola/customer-value-review)) for traceable KPIs and PowerPoint export on synthetic data. |
+- [MoE Deck](https://github.com/olivermikkola/moedeck-community): steer Claude Code, Codex and other coding agents from your phone. Alpha.
+- [3D-auto](https://github.com/olivermikkola/3D-auto): a small 3D engine in Rust with Lua scripting. It started out as [GTÅ](https://moesystems.com/labs/gta/), a driving game set in Turku that you can play in the browser.
