@@ -20,4 +20,3 @@ Keel runs open AI models on your own phone or computer and gives them real tools
 
 - [MoE Deck](https://github.com/olivermikkola/moedeck-community): steer Claude Code, Codex and other coding agents from your phone. Alpha.
 - [3D-auto](https://github.com/olivermikkola/3D-auto): a small 3D engine in Rust with Lua scripting. It started out as [GTÅ](https://moesystems.com/labs/gta/), a driving game set in Turku that you can play in the browser.
-- [Customer Value Review](https://moesystems.com/demos/lindstrom/): a hackathon demo where every figure in a customer review can be traced to its source ([source](https://github.com/olivermikkola/customer-value-review)).
